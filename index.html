@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nuclear Launch Panel</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f3f2f1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #323130;
+      margin-bottom: 2rem;
+    }
+
+    .input-field {
+      width: 300px;
+      padding: 10px 14px;
+      font-size: 16px;
+      border-radius: 4px;
+      border: 1px solid #605e5c;
+      outline: none;
+      margin-bottom: 20px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .input-field:focus {
+      border-color: #0078d4;
+      box-shadow: 0 0 0 2px rgba(0, 120, 212, 0.2);
+    }
+
+    .button {
+      padding: 14px 28px;
+      font-size: 18px;
+      font-weight: 600;
+      color: white;
+      background-color: #d13438; /* Fluent red */
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.2s, transform 0.1s;
+    }
+
+    .button:hover {
+      background-color: #a4262c;
+      transform: scale(1.05);
+    }
+
+    .button:active {
+      transform: scale(0.95);
+    }
+
+    .container {
+      background-color: white;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>NUCLEAR LAUNCH PANEL</h1>
+    <input type="text" class="input-field" placeholder="Enter target location">
+    <br>
+    <button class="button">Send Nuke</button>
+  </div>
+
+</body>
+</html>
